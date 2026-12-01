@@ -1,21 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import MainScreen from './screens/MainScreen';
+import MARScreen from './screens/MARScreen';
+import testscreen from './screens/testscreen';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Text</Text>
-      <StatusBar style="auto" />
-    </View>
+    <testscreen></testscreen>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#0051ff',
-
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
