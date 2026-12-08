@@ -1,12 +1,33 @@
 import React from "react";
-import { View,Text } from "react-native";
-
-function MainScreen(){
+import { View,Text, Button, StyleSheet } from "react-native";
+import MovieCard from "../components/MovieCard";
+function MainScreen({navigation}){
     return(
         <View>
             <Text>Hello from main screen</Text>
-        </View>
-    )
+     
+        <MovieCard
+            title="Interstallar"
+            year={2014}
+            genre= "Sci-fi"
+            rating={8.7}
+        />
+        <MovieCard
+            title="The Odessay"
+            year={2026}
+            genre= "Sci-fi"
+            rating={9.7}
+        />
+        <MovieCard
+            title="The Dark Knight"
+            year={2008}
+            genre= "Action"
+            rating={8.9}
+        />
+
+
+    </View>
+    );
 }
 
 export default MainScreen
