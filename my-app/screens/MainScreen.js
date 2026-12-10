@@ -24,6 +24,14 @@ function MainScreen({navigation}){
             genre= "Action"
             rating={8.9}
         />
+        <Button 
+            title="Go to MarsScreen"
+            onPress={() => navigation.navigate('List')}
+        />
+        <Button
+            title="Go to List Screen"
+            onPress={() => navigation.navigate('List')}
+        />
 
 
     </View>
