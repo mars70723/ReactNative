@@ -3,8 +3,9 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 
 import MainScreen from './screens/MainScreen';
-import DonjeScreen from './screens/MARScreen';
+import MARScreen from './screens/MARScreen';
 import ListScreen from './screens/ListScreen';
+import SecondScreen from './components/SecondScreen';
 
 const Stack = createStackNavigator();
 
