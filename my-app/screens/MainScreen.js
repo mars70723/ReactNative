@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, Button, StyleSheet } from 'react-native';
 import MovieCard from '../components/MovieCard';
-import SecondScreen from '../components/SecondScreen';
+
 function MainScreen({ navigation }) {
   return (
     <View style={styles.container} >
@@ -27,11 +27,11 @@ function MainScreen({ navigation }) {
           genre="Action"
          rating={9.0}
       />
-      <Button
-        title="Go to second Screen"
-        onPress={() => navigation.navigate('Second')}
+        <Button
+        title="Go to Button Screen"
+        onPress={() => navigation.navigate('ButtonScreen')}
       />
-
+    
       <Button
         title="Go to Mars Screen"
         onPress={() => navigation.navigate('Mars')}
@@ -44,6 +44,7 @@ function MainScreen({ navigation }) {
         title="Go to Second Screen"
         onPress={() => navigation.navigate('Second')}
       />
+    
     </View>
   );
 }

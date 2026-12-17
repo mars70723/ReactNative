@@ -1,7 +1,7 @@
 import React from "react";
 import { Button } from "react-native";
 import { View,Text } from "react-native";
-import SecondScreen from './components/SecondScreen';
+
 const MARScreen =()=>{
     return(
         <View>
